@@ -7,11 +7,13 @@ import smtplib
 from email.message import EmailMessage
 from dotenv import load_dotenv
 
-# --- RAHUL'S CREDENTIALS ---
-SENDER_EMAIL = "ariyanother123@gmail.com"
-APP_PASSWORD = "YOUR_APP_PASSWORD" 
-RECEIVER_EMAIL = "recievers7@gmail.com"
+# --- CREDENTIALS ---
+SENDER_EMAIL = os.getenv("SENDER_EMAIL")
+APP_PASSWORD = os.getenv("APP_PASSWORD")
+RECEIVER_EMAIL = os.getenv("RECEIVER_EMAIL")
 DEMO_MODE = True 
+
+client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
 # 1. PAGE CONFIGURATION & CSS
 st.set_page_config(page_title="CivicEye AI | Portal", page_icon="🌍", layout="wide")
