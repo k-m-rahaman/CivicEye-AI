@@ -54,4 +54,4 @@ streamlit run app_web.py
 ### 👨‍💻 The Team Nagorik
 Kazi Mustafijur Rahaman – Lead Developer & AI Integration
 
-Rahul, Satak, Ishan, Megha – Collaborators & Project Research
+Rahul, Satak, Ishan – Collaborators & Project Research
